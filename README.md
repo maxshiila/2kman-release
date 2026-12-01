@@ -10,7 +10,7 @@ MAN 正式客户端安装包与稳定频道更新清单。
 | macOS 13+ · Apple Silicon | **2.0.21** | [下载 DMG](https://dl.2kman.com/download/MAN-mac-arm64.dmg) | [备用下载](https://github.com/maxshiila/2kman-release/releases/download/v2.0.21/MAN-2.0.21-mac-arm64.dmg) |
 | macOS Intel | 暂未提供 | — | — |
 
-2.0.21 是 2.0 正式版的更新版本，Windows 和 Mac 同步发布：主界面整体改版，新增 PC 平台内测（仅足球 27 黑切，游戏电脑装「游戏电脑设定工具」），街球之王撤掉超级随机和出界玩法，MT 关键时刻和称霸赛人物走到画面边上也能认到。
+2.0.21 是 2.0 正式版的更新版本，Windows 和 Mac 同步发布：主界面整体改版，新增 PC 平台内测（仅足球 27 黑切，游戏电脑装「游戏电脑设定工具」），街球之王撤掉超级随机和出界玩法，MT 关键时刻和称霸赛人物走到画面边上也能认到。已装 2.0.x 的用户在软件内更新即可。
 
 [2.0.21 更新清单](RELEASE-NOTES-2.0.21.md) · [安装与使用教程](https://docs.2kman.com/guide/install/)
 

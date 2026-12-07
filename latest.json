@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "2.0.22",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.22",
+  "version": "2.0.23",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.23",
   "release_notes": {
-    "user_message": "MAN 2.0.22：足球 27 黑切修复门将当上队长退不下来、队长不按继续不开球；PC 手动串流支持鼠标和常用快捷键，监视器改画键盘；PC 运行结束不断线，下次开始直接接回；手动串流运行中可以直接选任务切换；更新和条款弹窗改大。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.22.md"
+    "user_message": "MAN 2.0.23：足球 27 黑切修复场上队员在大厅认不到光标、选不了位置，以及门将赛后一直不按「下一场比赛」；主界面所有按钮都能用键盘操作，⌘/Ctrl+Enter 开始或停止；弹窗和下拉加入进出场动效，小字放大、浅色字加深。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.23.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-2.0.22-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.22/MAN-2.0.22-win-x64.exe",
-      "sha256": "a07f35f1805e31f921852d6379867189e887ad732f37c77e9e5a731c677fb20e",
-      "size_bytes": 42291502,
+      "file_name": "MAN-2.0.23-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.23/MAN-2.0.23-win-x64.exe",
+      "sha256": "fbcf8b9439a97afa8e1430d82ccc659352c13a03db6b32da7a41ecfba7b39d0e",
+      "size_bytes": 42291452,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.22/MAN-2.0.22.payload.zip",
-        "sha256": "c1018db31fc9f903a1047c6b0efa3ac7e16bb616d2d87c1767008f39831da6c2",
-        "size_bytes": 47546195
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.23/MAN-2.0.23.payload.zip",
+        "sha256": "62580ee8ba51e88289bf6f390412e5e564276db2f182ab321f881b549fecb24e",
+        "size_bytes": 47541577
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-2.0.22-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.22/MAN-2.0.22-mac-arm64.dmg",
-      "sha256": "44ed26e70d88504e518f9e06698409a276caaf36bbadac8ae568689456420436",
-      "size_bytes": 42890225,
+      "file_name": "MAN-2.0.23-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.23/MAN-2.0.23-mac-arm64.dmg",
+      "sha256": "a4bde147e14a29d5159b6e901a0abf7dc03e04a1d37badb9db45456355e7aa9b",
+      "size_bytes": 42895285,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "JswAILk5+nQqZZDP0xOp9bjQJm3zFKkTArmbC+jF2RMA1tcQNE245EP73tbs6oSTNRMq3nsp8LiWwWUqSBZLAg=="
+    "value": "BO8FMy3wiCDbJbsvYuA27vuX/mkcGvhznpkX5JJaUtHfy0J4uDhIQ6uMCIiDWH26yf4DOL5lPpyAYXoADb/mAQ=="
   }
 }

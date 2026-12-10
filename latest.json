@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "2.0.24",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.24",
+  "version": "2.0.25",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.25",
   "release_notes": {
-    "user_message": "MAN 2.0.24：足球 27 黑切 PC 平台识别修复——弃权「确定」弹窗、赛季奖励页「继续」、主菜单光标在职业生涯项上、选球衣页「选择」、开球时分辨我方/对方发球。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.24.md"
+    "user_message": "MAN 2.0.25：主界面改成一个窗口——画面嵌进主窗口、多台设备用分页切换、新增本地录屏（带手柄操作）；设置合并成一个大窗口，Xbox 新增 1440p 画质（试验），并修复黑切、突破、试炼等多处问题。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.25.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-2.0.24-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.24/MAN-2.0.24-win-x64.exe",
-      "sha256": "76966fb007e3177cfaf346a1728c95921d9eb281f05444e36c0751b98b2890c9",
-      "size_bytes": 42293837,
+      "file_name": "MAN-2.0.25-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25-win-x64.exe",
+      "sha256": "069d0b43432f6403a729540b85e79f55810f1267cf3b646e457cad7031ff2a7a",
+      "size_bytes": 42424570,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.24/MAN-2.0.24.payload.zip",
-        "sha256": "8fedec2459b77bd0fff0179d7b21f20dc0154d07829a5b3434d4b2a199b794cf",
-        "size_bytes": 47547464
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25.payload.zip",
+        "sha256": "e8c8c4b1001de52ae64e73c9d0894bc8a07938ea30770ae90d70cb67233bb898",
+        "size_bytes": 47698569
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-2.0.24-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.24/MAN-2.0.24-mac-arm64.dmg",
-      "sha256": "975b3832f78995386d9fd557858649b381d7fc2191326a5d0b68236dc4fdbbf1",
-      "size_bytes": 42891425,
+      "file_name": "MAN-2.0.25-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25-mac-arm64.dmg",
+      "sha256": "b5587f16f48c25eeb74f6badfbfb12a61b071257b8674776c2b33c3df33408e7",
+      "size_bytes": 43921599,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "v84vS7Ha7vbbE0Y+ZPIpWkb+y2n9VILF69Y/JjUvRoCAwITqgsMIRmItagfBW8Blgt2MTq1gPbfxyMCjSRuxDQ=="
+    "value": "H6sUdzaNVUUDPBAgzM01AJ2E0rUhSxzHZWAsDWYNfB1y2OHgB707ENIp6MGexSMrE+WBK9oiVcFWjnmAry0dCQ=="
   }
 }

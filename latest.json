@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "2.0.25",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.25",
+  "version": "2.0.26",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.26",
   "release_notes": {
-    "user_message": "MAN 2.0.25：主界面改成一个窗口——画面嵌进主窗口、多台设备用分页切换、新增本地录屏（带手柄操作）；设置合并成一个大窗口，Xbox 新增 1440p 画质（试验），并修复黑切、突破、试炼等多处问题。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.25.md"
+    "user_message": "MAN 2.0.26：新增「保存回放」（事后把最近 30 秒～15 分钟存成 MP4）；主窗口按屏幕大小自动缩放，画面全屏铺满整块屏幕；Windows 界面内置中文字体；修好 Windows 录屏按钮点不了、Xbox 一直显示「等待首帧」。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.26.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-2.0.25-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25-win-x64.exe",
-      "sha256": "069d0b43432f6403a729540b85e79f55810f1267cf3b646e457cad7031ff2a7a",
-      "size_bytes": 42424570,
+      "file_name": "MAN-2.0.26-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.26/MAN-2.0.26-win-x64.exe",
+      "sha256": "a67dbd26abfa927a4b594271a81f22aa85945177bb10d894dfecc48092d950a0",
+      "size_bytes": 44555651,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25.payload.zip",
-        "sha256": "e8c8c4b1001de52ae64e73c9d0894bc8a07938ea30770ae90d70cb67233bb898",
-        "size_bytes": 47698569
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.26/MAN-2.0.26.payload.zip",
+        "sha256": "63c36a766bec657f056a2eba816d93b9ddd2c7f6dcbc8d0c1b229c7bd804a85d",
+        "size_bytes": 49826787
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-2.0.25-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.25/MAN-2.0.25-mac-arm64.dmg",
-      "sha256": "b5587f16f48c25eeb74f6badfbfb12a61b071257b8674776c2b33c3df33408e7",
-      "size_bytes": 43921599,
+      "file_name": "MAN-2.0.26-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.26/MAN-2.0.26-mac-arm64.dmg",
+      "sha256": "4fe43097af825a7bdf9fa8085c94c5a4cb3f32f83ef0a19f3056aa0d089513f6",
+      "size_bytes": 46103025,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "H6sUdzaNVUUDPBAgzM01AJ2E0rUhSxzHZWAsDWYNfB1y2OHgB707ENIp6MGexSMrE+WBK9oiVcFWjnmAry0dCQ=="
+    "value": "HcIadcDGUOMwVMjD5y9X/qJsNjYPXQruVHFtovjNPS54+P80D5l/cVXzrSwJ8Ea6ImxpbTSicHHBMf4qjOp9DQ=="
   }
 }

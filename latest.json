@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "2.0.27",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v2.0.27",
+  "version": "3.0.0",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.0.0",
   "release_notes": {
-    "user_message": "MAN 2.0.27：全新主界面，深色、浅色两套都重新设计；锁绿提前量放到首页，点开始 / 停止立刻有反应；PS5 可以单独更换主机 IP、不用重新配对；录屏一次一个文件夹，可选「录完打成压缩包」。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-2.0.27.md"
+    "user_message": "MAN 3.0.0：投篮条支持自动识别、直线条和箭头条，PS5 / Xbox 出厂延迟统一为 48 毫秒；Windows 上 PS5 / Xbox 默认硬件解码，画面更顺、更跟手；称霸赛新增每日挑战（测试版）、捍卫地盘和多种防守战术；手动串流新增健身房节奏辅助。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.0.0.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-2.0.27-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.27/MAN-2.0.27-win-x64.exe",
-      "sha256": "dd5f8ec270b7c06ddc3d579677ebc78f445cdd26dee63f08b4ec16c639852a7f",
-      "size_bytes": 44579375,
+      "file_name": "MAN-3.0.0-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.0/MAN-3.0.0-win-x64.exe",
+      "sha256": "7081d869d1423c0b88181d781a8d6f5060298d4f53aa889bf9febc9b170dbda0",
+      "size_bytes": 48291496,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.27/MAN-2.0.27.payload.zip",
-        "sha256": "d9ecdead7dbafea98e328edbdbcc9aeb646dd5ed865f0ec2e00c9d94ac7fbe4d",
-        "size_bytes": 49863100
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.0/MAN-3.0.0.payload.zip",
+        "sha256": "cefcc96d3f881195e7a436bf455be29f5e66ae20f243d03285bb8fd3bf1c2a17",
+        "size_bytes": 53593021
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-2.0.27-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v2.0.27/MAN-2.0.27-mac-arm64.dmg",
-      "sha256": "bf61e9f5686a867ba96fd79458a60652cae9625683ac40178483f5adecaf5f74",
-      "size_bytes": 45266160,
+      "file_name": "MAN-3.0.0-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.0/MAN-3.0.0-mac-arm64.dmg",
+      "sha256": "7b9880cbc1d04f2081985b356656a7e2da00a72aa6c5ae0769303fb932a3c700",
+      "size_bytes": 48408011,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "v+OViQtdHbMEGsPHzKk7bYXeZqvoEv/3gwvp5X5Axs5Al1iPTY2oIkpPvUQnDtsHjqtceWxa7dRhPqM8OhTcDg=="
+    "value": "8Web7L6wYYlGuZ/kWNZDdqGxqrWmSOFt0rbYWyC2Qo1wcV5PXQ8ZPep6GeWjXZii9+W8mLN1ZbvYgA55U9L2Bw=="
   }
 }

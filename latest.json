@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "3.0.1",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.0.1",
+  "version": "3.0.2",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.0.2",
   "release_notes": {
-    "user_message": "MAN 3.0.1：Windows 开放高级功能（输卡密解锁，支持采集卡手动串流和 Titan Two 实体 R3 原地投篮）；锁绿提前量按采集卡和串流分开记；修好直线条中距离出手偏晚、箭头条早放和晚认；采集卡画面不再发糊。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.0.1.md"
+    "user_message": "MAN 3.0.2：锁绿提前量可以起名存成方案、点名字切换；松手时刻重新算，丢包后恢复更快；720p 浅色背景和采集卡偏暗的画面也能认条；首页、任务页和战报全新界面。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.0.2.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-3.0.1-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.1/MAN-3.0.1-win-x64.exe",
-      "sha256": "630810bcee111330d814128bd6ac8cea84949878d0a571ee76eedafdd07a1fe3",
-      "size_bytes": 48348287,
+      "file_name": "MAN-3.0.2-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.2/MAN-3.0.2-win-x64.exe",
+      "sha256": "6ec7778d9a39cbe6743fec05e4c580d7c10479f472f0872f636f21079cdb7c70",
+      "size_bytes": 52636850,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.1/MAN-3.0.1.payload.zip",
-        "sha256": "3c1f563bead36526d3495a67c60e598564f48abbe81b2c19a55691fa4942acb2",
-        "size_bytes": 53631400
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.2/MAN-3.0.2.payload.zip",
+        "sha256": "3361dcbd47431d7c77f18ccefe50c09263155f0cdae7617d30c45f95b18b17cf",
+        "size_bytes": 58007739
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-3.0.1-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.1/MAN-3.0.1-mac-arm64.dmg",
-      "sha256": "f2dbde6b3ee773dfbf9f69355528095bad8e53c32e1a68a8139a785064307e5a",
-      "size_bytes": 48428407,
+      "file_name": "MAN-3.0.2-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.2/MAN-3.0.2-mac-arm64.dmg",
+      "sha256": "4c50ab477575f42d154e14c4f5d9c4cbf0b1081b1b9d0618b01a1f84c48132cd",
+      "size_bytes": 53211438,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "vlWXNJ9stAo7wGwEyTT+zE/p5x0cOjU2C0nih5JOHjQN9W816TatlUEsONY5MACe8lbHW9hMWZ9vg9Uv0Dl0Aw=="
+    "value": "V2NGuhQU/ZGCBa5hMFwj6D5N5ihWOgoC8Z/n6KJuhEKq0e5twACaNYbTIdf2peoCObJawEJJ7VXmkd6+J7iQCQ=="
   }
 }

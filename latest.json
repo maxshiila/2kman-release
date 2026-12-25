@@ -2,11 +2,11 @@
   "schema_version": 2,
   "channel": "stable",
   "status": "published",
-  "version": "3.0.3",
-  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.0.3",
+  "version": "3.1.0",
+  "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.1.0",
   "release_notes": {
-    "user_message": "MAN 3.0.3：每一杆都准时松手，手一松就能投下一球；手动锁绿可以拉右摇杆投篮，新增自动延迟（默认关）；Titan 能自己选出手键；Xbox 串流不再自己断开；街球之王新增「挡拆变向」。",
-    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.0.3.md"
+    "user_message": "MAN 3.1.0：自动任务也能用采集卡＋Titan 跑了（Windows，要第 9 版高级组件）；手柄插在 Titan 上时电脑键盘也能操作；采集卡有声音；自动延迟校准好就锁住，不再越调越晚；MT 三威胁突破修好不发球、走位刹不住；全新标志。",
+    "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.1.0.md"
   },
   "mandatory": false,
   "mandatory_reason": "",
@@ -16,25 +16,25 @@
       "installer_type": "windows-exe",
       "layout": "versioned-v1",
       "available": true,
-      "file_name": "MAN-3.0.3-win-x64.exe",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.3/MAN-3.0.3-win-x64.exe",
-      "sha256": "f075e945e79800605cf3e44cc9d5f44454b05b2b28823759b18bc14d55376532",
-      "size_bytes": 54537648,
+      "file_name": "MAN-3.1.0-win-x64.exe",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.1.0/MAN-3.1.0-win-x64.exe",
+      "sha256": "a227f51b3088646c143d813f13f1aad4a3646d5568a2acd9cdb6b3738d4eb1c8",
+      "size_bytes": 54876917,
       "min_os": "Windows 10 x64",
       "payload": {
-        "url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.3/MAN-3.0.3.payload.zip",
-        "sha256": "3bfb11769039d4cdb9a0da0bdc3541010c4d538551c4d9adb61ddab932f194bc",
-        "size_bytes": 59973001
+        "url": "https://github.com/maxshiila/2kman-release/releases/download/v3.1.0/MAN-3.1.0.payload.zip",
+        "sha256": "1e47b175d5cf31a683418afca45bd36ba903710194440af5a034ce6c570332df",
+        "size_bytes": 60479222
       },
       "deltas": []
     },
     "macos-arm64": {
       "installer_type": "macos-dmg",
       "available": true,
-      "file_name": "MAN-3.0.3-mac-arm64.dmg",
-      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.0.3/MAN-3.0.3-mac-arm64.dmg",
-      "sha256": "25f3e39c8545acd2e568aa9fc2afaa32a040745a91ccfa9d6099c5c1887b6be4",
-      "size_bytes": 54385622,
+      "file_name": "MAN-3.1.0-mac-arm64.dmg",
+      "origin_url": "https://github.com/maxshiila/2kman-release/releases/download/v3.1.0/MAN-3.1.0-mac-arm64.dmg",
+      "sha256": "90e8a7c0360c9f01d69bfa4b617fb6b053f2a522cfd35662c9bcc6bb2f23502d",
+      "size_bytes": 56146607,
       "min_os": "macOS 13",
       "deltas": []
     },
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "eg4/UfGq6F2uN55qvJPkYZWewelnIMzULOzQuY3k5mTUVF5VffSbv+EswYcey2U+pc5nT/OE6xbrQ+1JLL0gCA=="
+    "value": "+GzgD9UjYWCOPg5is2d6S7P+xZraBZN+19bvalLtUW5uc7vidiJDj1sKLZpIo0kIzJ0Ok+yGyJkpq0Nh9otACQ=="
   }
 }

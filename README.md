@@ -10,7 +10,7 @@ MAN 正式客户端安装包与稳定频道更新清单。
 | macOS 13+ · Apple Silicon | **3.1.0** | [下载 DMG](https://dl.2kman.com/download/MAN-mac-arm64.dmg) | [备用下载](https://github.com/maxshiila/2kman-release/releases/download/v3.1.0/MAN-3.1.0-mac-arm64.dmg) |
 | macOS Intel | 暂未提供 | — | — |
 
-3.1.0 Windows 和 Mac 同步发布：自动任务也能用采集卡＋Titan 跑了（Windows，要第 9 版高级组件）；手柄插在 Titan 上时电脑键盘也能操作；采集卡有声音；自动延迟校准好就锁住，不再越调越晚；MT 三威胁突破修好不发球、走位刹不住；全新标志。已装 3.0.x 的用户在软件内更新即可。
+3.1.0 Windows 和 Mac 同步发布：高级功能有更新（Windows）；自动延迟校准好就锁住，不再越调越晚；MT 三威胁突破修好不发球、走位刹不住；全新标志。已装 3.0.x 的用户在软件内更新即可。
 
 [3.1.0 更新清单](RELEASE-NOTES-3.1.0.md) · [安装与使用教程](https://docs.2kman.com/guide/install/)
 

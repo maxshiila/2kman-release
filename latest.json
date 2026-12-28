@@ -5,7 +5,7 @@
   "version": "3.1.0",
   "release_page": "https://github.com/maxshiila/2kman-release/releases/tag/v3.1.0",
   "release_notes": {
-    "user_message": "MAN 3.1.0：自动任务也能用采集卡＋Titan 跑了（Windows，要第 9 版高级组件）；手柄插在 Titan 上时电脑键盘也能操作；采集卡有声音；自动延迟校准好就锁住，不再越调越晚；MT 三威胁突破修好不发球、走位刹不住；全新标志。",
+    "user_message": "MAN 3.1.0：高级功能有更新（Windows）；自动延迟校准好就锁住，不再越调越晚；MT 三威胁突破修好不发球、走位刹不住；全新标志。",
     "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.1.0.md"
   },
   "mandatory": false,
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "+GzgD9UjYWCOPg5is2d6S7P+xZraBZN+19bvalLtUW5uc7vidiJDj1sKLZpIo0kIzJ0Ok+yGyJkpq0Nh9otACQ=="
+    "value": "cm1YkefvfaaIIUBv+Y5mrMKvHmrLOTpyNjlHQZH9bFsPblwyj6PsA8VP1GIOM4xbDJQ99aLw8wGT2GU/r7XGBA=="
   }
 }

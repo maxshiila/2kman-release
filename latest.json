@@ -9,8 +9,8 @@
     "url": "https://github.com/maxshiila/2kman-release/blob/main/RELEASE-NOTES-3.1.3.md"
   },
   "mandatory": false,
-  "mandatory_reason": "",
-  "min_supported_version": "",
+  "mandatory_reason": "这个版本已经停用，更新后就能接着用，剩下的时长不变。更新完用邮箱登录一次就行。",
+  "min_supported_version": "3.1.0",
   "platforms": {
     "windows-x64": {
       "installer_type": "windows-exe",
@@ -50,6 +50,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "man-release-ed25519-v1",
-    "value": "kJhVObhaJNIa5kNMXsoFxyJnC0FEU7YLqMiAMDkS2J7N7jug2AWMdze+n+D7a+wgkt4cf46Ez2bABteOxWLHCQ=="
+    "value": "nsxdxOChXKmQKziUam+avp61uHc4STRYunx9pxB7UXx3qOJnG6vIHMztZhLodLdHqSVFCF7ibXGLtrQUyv97Aw=="
   }
 }
